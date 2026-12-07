@@ -146,8 +146,8 @@ def compile_intent(intent):
     reqs = intent["requirements"]
     if not isinstance(caps, list) or not all(isinstance(c, str) for c in caps) or not unique_ids(caps):
         raise ValueError("invalid capability IDs")
-    if not isinstance(reqs, list) or not reqs:
-        raise ValueError("requirements must be nonempty")
+    if not isinstance(reqs, list) or not 1 <= len(reqs) <= 500:
+        raise ValueError("require 1–500 requirements")
     engines, ids = [], []
     for r in reqs:
         if not isinstance(r, dict) or set(r) != {"id", "description", "tests", "capabilities"}:

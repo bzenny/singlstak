@@ -1,0 +1,56 @@
+{
+  "version": "1.0",
+  "mandatory": [
+    {
+      "id": "G01",
+      "name": "Source and regression",
+      "criterion": "Exact candidate checkout; clean tree; Python and Node suites plus interoperability regressions exit 0; source and release artifacts hashed."
+    },
+    {
+      "id": "G02",
+      "name": "Archive and authority security",
+      "criterion": "Independent hostile ZIP/registry/contract tests: corruption, traversal, case collisions, oversized inflation, duplicate entries, wrong hashes, malformed URLs, mismatched task/product, omitted mandatory requirements, false evidence; no unresolved blocker/high."
+    },
+    {
+      "id": "G03",
+      "name": "Browser Zero",
+      "criterion": "Chromium and Firefox on supported desktop platforms, offline file URL; create/handoff/compile, dispatch/download/receive, ZIP export/import including deflate, registry merge/search, save/reload/backup/restore, genome/reorient; no uncaught errors or unexpected network requests."
+    },
+    {
+      "id": "G04",
+      "name": "Local Studio",
+      "criterion": "Real browser loopback workflow: create/compile, ZIP export/import, registry, genome/reorient, bridge dispatch/receive; invalid token and Host rejected; no unexpected network requests."
+    },
+    {
+      "id": "G05",
+      "name": "Independent reviews",
+      "criterion": "Guardian, Architect, Scientist, Practitioner reports for exact candidate and all prior tranches; all mandatory criteria pass; zero unresolved blocker/high and all mandatory medium findings closed."
+    },
+    {
+      "id": "G06",
+      "name": "Cross-host portability",
+      "criterion": "Three materially distinct capable agent environments; same standalone bootstrap and task blueprint; all mandatory acceptance tests pass; verified handoff between two distinct hosts and reorientation preserving unaffected invariants."
+    },
+    {
+      "id": "G07",
+      "name": "Verified realizations",
+      "criterion": "Studio LiteLaunch with exact Genome/source/startup/evidence/rollback; Task Tracker and Community Events runnable demonstrations, independently reproduce mandatory tests; at least one cross-host selective reorientation with regression evidence."
+    },
+    {
+      "id": "G08",
+      "name": "Comparative evidence",
+      "criterion": "Five benchmark domains, same briefs/model/tools/budget per arm, at least three fresh runs per arm per claimed environment, all outcomes reported; preregistered scoring and independent evaluation; no efficacy claim beyond results."
+    },
+    {
+      "id": "G09",
+      "name": "Distribution and documentation",
+      "criterion": "Seed archive digest and both runtime imports pass; launch links resolve, license/NOTICE/dependency rights reviewed, quickstarts reproduced on clean environments, limitations accurate; release package checksums verified."
+    },
+    {
+      "id": "G10",
+      "name": "Release authorization",
+      "criterion": "Maintainer explicitly approves exact candidate SHA after independent evidence review; no unresolved mandatory finding, release manifest includes checksums, rollback and publication scope."
+    }
+  ],
+  "rule": "Every mandatory gate PASS on same exact final candidate; independent evidence review and explicit maintainer approval; no unresolved mandatory findings. Missing/blocked/fail/not-run is NO-GO."
+}

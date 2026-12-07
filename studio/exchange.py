@@ -24,6 +24,7 @@ def https(s):
         if not isinstance(s,str) or any(ord(c)<=32 for c in s) or "\\" in s:
             return False
         u = urlsplit(s)
+        _ = u.port  # Reject malformed or out-of-range ports.
         return u.scheme == "https" and bool(u.hostname) and not u.username and not u.password
     except ValueError:
         return False
