@@ -9,6 +9,8 @@ from pathlib import Path
 from runtime.singlestak import ROOT, compile_intent, validate_genome, dump
 from studio.exchange import create, inspect, merge, MAX, digest
 
+from studio.bridge import negotiate, dispatch, receive
+
 TOKEN=secrets.token_urlsafe(32)
 STATIC=Path(__file__).resolve().parent
 
@@ -31,7 +33,7 @@ class Handler(BaseHTTPRequestHandler):
         if not self.allowed():return self.js(403,{"error":"invalid host"})
         if self.path=="/api/bootstrap":
             return self.js(200,{"token":TOKEN,"bootstrap":(ROOT/"SINGLE-STAK.md").read_text()})
-        table={"/":("index.html","text/html; charset=utf-8"),"/style.css":("style.css","text/css"),"/app.js":("app.js","text/javascript")}
+        table={"/bridge":("bridge.html","text/html; charset=utf-8"),"/bridge.js":("bridge.js","text/javascript"),"/":("index.html","text/html; charset=utf-8"),"/style.css":("style.css","text/css"),"/app.js":("app.js","text/javascript")}
         if self.path not in table:return self.js(404,{"error":"not found"})
         p,k=table[self.path]
         self.send(200,(STATIC/p).read_bytes(),k)
@@ -43,6 +45,9 @@ class Handler(BaseHTTPRequestHandler):
             if not 0<n<=MAX*2:raise ValueError("request size")
             data=json.loads(self.rfile.read(n))
             if not isinstance(data,dict):raise ValueError("expected object")
+            if self.path=="/api/negotiate":return self.js(200,negotiate(data["provider"],data["required"],data["reported"]))
+            if self.path=="/api/dispatch":return self.js(200,dispatch(data["provider"],data["intent"],data["reported"]))
+            if self.path=="/api/receive":return self.js(200,receive(data["task"],data["result"]))
             if self.path=="/api/compile":return self.js(200,compile_intent(data["intent"]))
             if self.path=="/api/pack":
                 b=create(data["intent"],data["metadata"])

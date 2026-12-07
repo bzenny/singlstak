@@ -1,0 +1,27 @@
+{
+  "version": "0.1",
+  "collections": {
+    "blueprints": [
+      {
+        "id": "task-tracker",
+        "source": "registry.json",
+        "status": "unverified"
+      }
+    ],
+    "engines": [
+      {
+        "id": "core-engines",
+        "source": "engines/",
+        "status": "author-specified"
+      }
+    ],
+    "stakpacks": [
+      {
+        "id": "task-tracker-0.1.0",
+        "source": "registry.json",
+        "status": "unverified"
+      }
+    ],
+    "verified_realizations": []
+  }
+}

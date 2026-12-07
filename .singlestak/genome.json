@@ -1,0 +1,162 @@
+{
+  "version": "0.2",
+  "product_id": "single-stak-studio",
+  "revision": 1,
+  "checkpoint": "tranche-005-candidate; parent 176390e861eca5fa32539c07d33380115171a14b",
+  "requirements": [
+    {
+      "id": "R1",
+      "description": "Compile structured intent",
+      "mandatory": true,
+      "tests": [
+        "T1"
+      ]
+    },
+    {
+      "id": "R2",
+      "description": "Export and inspect blueprint; merge registry",
+      "mandatory": true,
+      "tests": [
+        "T2"
+      ]
+    },
+    {
+      "id": "R3",
+      "description": "Provider-independent contract and capability negotiation",
+      "mandatory": true,
+      "tests": [
+        "T3"
+      ]
+    },
+    {
+      "id": "R4",
+      "description": "Browser workflows create, exchange, evolve and bridge",
+      "mandatory": true,
+      "tests": [
+        "T4"
+      ]
+    },
+    {
+      "id": "R5",
+      "description": "Inspect genome and produce reorientation handoff",
+      "mandatory": true,
+      "tests": [
+        "T1",
+        "T4"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "runtime",
+      "paths": [
+        "runtime/singlestak.py"
+      ],
+      "dependencies": [],
+      "requirements": [
+        "R1",
+        "R5"
+      ],
+      "invariants": [
+        "No provider API required"
+      ]
+    },
+    {
+      "id": "exchange",
+      "paths": [
+        "studio/exchange.py",
+        "exchange/SPEC.md"
+      ],
+      "dependencies": [
+        "runtime"
+      ],
+      "requirements": [
+        "R2"
+      ],
+      "invariants": [
+        "Never execute imported ZIP"
+      ]
+    },
+    {
+      "id": "bridge",
+      "paths": [
+        "studio/bridge.py",
+        "studio/bridge.js",
+        "studio/bridge.html"
+      ],
+      "dependencies": [
+        "runtime"
+      ],
+      "requirements": [
+        "R3",
+        "R4"
+      ],
+      "invariants": [
+        "Reported is not verified",
+        "No external dispatch"
+      ]
+    },
+    {
+      "id": "ui",
+      "paths": [
+        "studio/index.html",
+        "studio/app.js",
+        "studio/style.css",
+        "studio/server.py"
+      ],
+      "dependencies": [
+        "exchange",
+        "bridge"
+      ],
+      "requirements": [
+        "R4",
+        "R5"
+      ],
+      "invariants": [
+        "Loopback only",
+        "Untrusted text rendered as text"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "T1",
+      "status": "passed",
+      "evidence": [
+        "Author-run 11 runtime unit tests"
+      ]
+    },
+    {
+      "id": "T2",
+      "status": "passed",
+      "evidence": [
+        "Author-run 5 exchange unit tests"
+      ]
+    },
+    {
+      "id": "T3",
+      "status": "passed",
+      "evidence": [
+        "Author-run 4 bridge unit tests; no remote providers tested"
+      ]
+    },
+    {
+      "id": "T4",
+      "status": "blocked",
+      "evidence": [
+        "Chromium navigation to loopback blocked by administrator; full browser suite not completed"
+      ]
+    }
+  ],
+  "decisions": [
+    "Python standard library",
+    "Manual handoff adapters",
+    "Local-first browser UI"
+  ],
+  "dependencies": [
+    "Python >=3.10; Chromium and Playwright optional for tests"
+  ],
+  "change_history": [
+    "Tranche 005 initial candidate genome"
+  ]
+}
