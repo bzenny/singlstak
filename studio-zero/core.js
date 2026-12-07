@@ -1,6 +1,6 @@
 const ID=/^[A-Za-z0-9][A-Za-z0-9_-]{0,61}$/;
 const obj=x=>x!==null&&typeof x==="object"&&!Array.isArray(x);
-const keys=(x,k)=>obj(x)&&Object.keys(x).sort().join("|")===k.slice().sort().join("|");
+const keys=(x,k)=>obj(x)&&Object.keys(x).length===k.length&&k.every(y=>Object.hasOwn(x,y));
 const arr=(x,f)=>Array.isArray(x)&&x.every(f);
 const str=x=>typeof x==="string"&&x.trim().length>0;
 const unique=x=>new Set(x).size===x.length;

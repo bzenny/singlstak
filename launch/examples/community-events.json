@@ -1,0 +1,15 @@
+{
+  "product_id": "event-demo",
+  "authority_ref": "local-only",
+  "verified_capabilities": [],
+  "requirements": [
+    {
+      "id": "R1",
+      "description": "Filter synthetic events",
+      "tests": [
+        "Filter returns matching events"
+      ],
+      "capabilities": []
+    }
+  ]
+}

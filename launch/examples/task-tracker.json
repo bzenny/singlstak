@@ -1,0 +1,15 @@
+{
+  "product_id": "task-demo",
+  "authority_ref": "local-only",
+  "verified_capabilities": [],
+  "requirements": [
+    {
+      "id": "R1",
+      "description": "Create and persist tasks",
+      "tests": [
+        "Create and reload"
+      ],
+      "capabilities": []
+    }
+  ]
+}
