@@ -1,0 +1,30 @@
+{
+  "spec": "0.1",
+  "examples": [
+    {
+      "id": "app",
+      "brief": "benchmarks/fixtures/app.md",
+      "status": "unverified-blueprint"
+    },
+    {
+      "id": "website",
+      "brief": "benchmarks/fixtures/website.md",
+      "status": "unverified-blueprint"
+    },
+    {
+      "id": "dashboard",
+      "brief": "benchmarks/fixtures/dashboard.md",
+      "status": "unverified-blueprint"
+    },
+    {
+      "id": "game",
+      "brief": "benchmarks/fixtures/game.md",
+      "status": "unverified-blueprint"
+    },
+    {
+      "id": "agent",
+      "brief": "benchmarks/fixtures/agent.md",
+      "status": "unverified-blueprint"
+    }
+  ]
+}

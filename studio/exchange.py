@@ -21,6 +21,8 @@ def digest(b):
 
 def https(s):
     try:
+        if not isinstance(s,str) or any(ord(c)<=32 for c in s) or "\\" in s:
+            return False
         u = urlsplit(s)
         return u.scheme == "https" and bool(u.hostname) and not u.username and not u.password
     except ValueError:
@@ -63,12 +65,12 @@ def inspect(data,expected=""):
         with ZipFile(io.BytesIO(data)) as z:
             entries=z.infolist()
             names=[e.filename for e in entries]
-            if len(entries)>512 or len(set(names))!=len(names) or sum(e.file_size for e in entries)>TOTAL:
+            if len(entries)>512 or len(set(n.casefold() for n in names))!=len(names) or sum(e.file_size for e in entries)>TOTAL:
                 raise ValueError("archive limits or duplicate paths")
             if any(not safe_path(e.filename) or e.is_dir() or stat.S_ISLNK(e.external_attr>>16) or e.flag_bits&1 for e in entries):
                 raise ValueError("unsafe archive member")
             for p in names:
-                if any(q!=p and p.startswith(q+"/") for q in names):
+                if any(q!=p and p.casefold().startswith(q.casefold()+"/") for q in names):
                     raise ValueError("file/directory collision")
             files={n:z.read(n) for n in names}
         manifest=json.loads(files.pop("MANIFEST.json"))

@@ -28,4 +28,8 @@ def receive(task, result):
     errors=validate_genome(g,release=result['status']=='reported-complete') if g is not None else ['missing genome']
     if g is not None and not errors and g['product_id']!=task['intent']['product_id']:
         errors.append('product mismatch')
+    if g is not None and not errors:
+        original = task['intent']['requirements']
+        if any(not any(x['id']==q['id'] and x['mandatory'] and x['description']==q['description'] for x in g['requirements']) for q in original):
+            errors.append('original requirements missing or changed')
     return {'accepted':not errors,'errors':errors,'status':'unverified-report','task_id':task['task_id']}
