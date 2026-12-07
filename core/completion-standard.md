@@ -1,0 +1,2 @@
+# Completion standard
+A LiteLaunch PASS requires every mandatory acceptance test to pass with observed evidence, a runnable artifact, reproducible instructions, accessible source/config, dependency/license inventory, known limitations, and checkpoint/reorientation registry. A blocked or untested mandatory requirement yields PARTIAL or BLOCKED, never PASS. Optional feature omissions are disclosed. Review security relevant to the product. Record exact commands, environment, results and any untested paths. Do not equate code generation with runtime verification.

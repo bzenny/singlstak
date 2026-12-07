@@ -1,0 +1,2 @@
+# Development tranche 001
+Proposed branch: development/tranche-001-foundation. Deliver charter, constitution, standalone compiler prompt, modular engines, schemas, GameStak profile and synthetic benchmark. Independent review: check authority boundaries, standalone prompt completeness, milestone traceability, test falsifiability, portability and licensing. Require benchmark runs before claiming effectiveness. Review only; no merge/deployment implied.

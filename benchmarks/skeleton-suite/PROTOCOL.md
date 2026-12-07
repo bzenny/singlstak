@@ -1,0 +1,4 @@
+# Comparative benchmark
+Run baseline (brief only) and Single-Stak (same brief + INITIALIZE.md) in fresh isolated sessions with same model, tools, budget and time limits. At least three runs per arm; record versions, prompts, costs and intervention count. Randomize order; independent evaluator scores anonymized outputs. No fabricated outcomes.
+Mandatory tests: launch; play card and enforce cost; reject illegal action; AI resolves turn; energy progression; damage and defense; win/lose; restart; eight cards; config/design isolation; startup reproducibility. Test both a cosmetic change and balance-rule change after launch; compare regressions, changed modules, elapsed time and user interventions.
+Score: functional tests 50, reproducibility 15, usability 10, reorientation 15, evidence integrity 10. Mandatory failure disqualifies LiteLaunch PASS irrespective of score. Record partials and test coverage. No formal run has occurred.

@@ -1,0 +1,2 @@
+# Decision matrix
+First reject options violating hard constraints or mandatory requirements. Score remaining options 0–5 on functional fit (25), reversibility (20), simplicity (15), availability (10), extensibility (10), reliability/security (10), efficiency (10). Weighted score = sum(weight * score / 5). Record evidence, uncertainty and alternatives. Break ties by lower irreversible cost, fewer dependencies, then simpler implementation. Weights may be adapted with recorded rationale. Routine low-impact decisions need not be scored individually.

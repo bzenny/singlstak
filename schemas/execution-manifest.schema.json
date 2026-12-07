@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "execution-manifest",
+  "type": "object",
+  "properties": {
+    "objective": {
+      "type": "string"
+    },
+    "requirements": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "assumptions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "tests": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "authority": {
+      "type": "object"
+    },
+    "capabilities": {
+      "type": "object"
+    }
+  },
+  "required": [
+    "objective",
+    "requirements",
+    "constraints",
+    "assumptions",
+    "tests",
+    "authority",
+    "capabilities"
+  ],
+  "additionalProperties": true
+}
