@@ -1,0 +1,2 @@
+# GameStak profile
+Separate game rules/state from rendering and input. Use deterministic seed support when practical. Verify legal actions, turn transitions, resources, victory/defeat, restart, interaction feedback and accessibility. Prefer original or suitably licensed assets. Use a lightweight rendering alternative if 3D is unavailable unless 3D is mandatory. Record balance assumptions and isolate card/rule definitions for changes.

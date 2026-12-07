@@ -1,0 +1,1 @@
+Extract objective, audience, workflows, mandatory requirements, constraints, assumptions, non-goals and observable tests. Distinguish explicit statements from inference; assign stable requirement IDs; resolve ordinary ambiguities autonomously. Preserve material conflicts in the ledger.
