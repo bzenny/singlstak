@@ -1,0 +1,2 @@
+# Five-minute start
+Open studio-zero.html in a modern browser. Enter an idea and generate handoff. Send to your chosen capable agent with actual authorization. Ask for normalized intent, source, Genome and evidence. Paste normalized JSON into Studio Zero and compile; download contract if desired. Inspect returned Genome; do not infer truth from a structural pass. For ZIP export/inspection use Python Studio. Import root registry.json to discover the seed. Share via a public PR following SUBMISSION.md; do not publish secrets.

@@ -63,7 +63,9 @@ def check_schema(name, obj):
 def safe_path(p):
     return (isinstance(p, str) and bool(p) and "\\" not in p and ":" not in p
             and not any(ord(c) < 32 for c in p) and not p.startswith("/")
-            and all(x not in ("", ".", "..") for x in p.split("/")))
+            and all(x not in ("", ".", "..") and not x.endswith((".", " "))
+                    and not re.match(r"^(con|prn|aux|nul|com[1-9]|lpt[1-9])(\.|$)", x, re.I)
+                    for x in p.split("/")))
 
 
 def graph_order(nodes):
@@ -150,7 +152,7 @@ def compile_intent(intent):
     for r in reqs:
         if not isinstance(r, dict) or set(r) != {"id", "description", "tests", "capabilities"}:
             raise ValueError("invalid requirement record")
-        if not isinstance(r["id"], str) or not ID.fullmatch(r["id"]):
+        if not isinstance(r["id"], str) or not ID.fullmatch(r["id"]) or len(r["id"]) > 62:
             raise ValueError("invalid requirement ID")
         if not isinstance(r["description"], str) or not r["description"].strip():
             raise ValueError("missing description")
