@@ -1,0 +1,27 @@
+{
+  "product_id": "task-tracker",
+  "authority_ref": "local-only",
+  "verified_capabilities": [
+    "filesystem"
+  ],
+  "requirements": [
+    {
+      "id": "R1",
+      "description": "Create and persist a task",
+      "tests": [
+        "Create task and reload"
+      ],
+      "capabilities": [
+        "filesystem"
+      ]
+    },
+    {
+      "id": "R2",
+      "description": "Reject empty titles",
+      "tests": [
+        "Empty title is rejected"
+      ],
+      "capabilities": []
+    }
+  ]
+}

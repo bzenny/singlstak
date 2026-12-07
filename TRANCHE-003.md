@@ -1,0 +1,3 @@
+# Tranche 003 — operational intelligence
+Parent 52cc1c6. Deliver standalone bootstrap, deterministic structured reference compiler, plan validator, StakPack ZIP generator, genome validator, example and tests. Python standard library only. No merge, deployment, expenditure or Operation First Realization.
+Review gates: execute tests on Python 3.10+; adversarial review of paths, authority references, malformed inputs, dependencies and evidence; portability trials in independent LLM environments; benchmark execution remains pending. Reference runtime is not an LLM agent or general build orchestrator.
