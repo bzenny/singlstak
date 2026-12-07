@@ -1,0 +1,6 @@
+# Single-Stak Product Genome (SPG) v0.2
+A versioned manifest accompanying the product. It records intent, modules, interfaces, decisions, constraints, dependencies, checkpoints, test evidence and change history. Store at .singlestak/genome.json. Paths are relative to project root; no secrets or private data. Record hashes where supported; null is not proof. Use stable IDs. A schema-valid genome is not necessarily accurate: reconcile against actual files and runtime.
+## Handoff
+Load constitution, genome and source. Verify schema and all references; inspect checkpoint, hashes and evidence. Mark stale/missing records. Interpret requested change; map affected requirements and modules; traverse reverse dependency graph; preserve unaffected invariants. Snapshot; implement smallest adequate change; rerun impacted and core regression tests; update revision, parent checkpoint, decisions and evidence. If an invariant must change, require explicit user direction or document blocker. Never infer authorization from genome.
+## Reorientation
+R1 reskin, R2 rearrange, R3 rebalance, R4 extend, R5 replace, R6 reorient, R7 restore. Record change scope, unchanged modules, test results and rollback. Hash unchanged modules before/after where possible.

@@ -1,0 +1,2 @@
+# Agent fixture
+Build local deterministic workflow that ingests synthetic tasks, classifies by explicit keyword rules, proposes actions, requires approval before simulated external action, and logs results. No real external writes or LLM API required. Tests: known category, unknown category, denial, approval, audit trail, retry idempotency. Reorient: change classification rule; preserve approval boundary and logs.
