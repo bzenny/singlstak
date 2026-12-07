@@ -1,0 +1,2 @@
+# Federation
+Any public GitHub repository can publish a registry.json conforming to SPEC.md. The root registry.json contains the first synthetic blueprint listing, pinned to an immutable commit and external SHA-256 digest. Download the index and import in Studio; obtain ZIP manually and inspect against its digest. This is a seed node, not a global crawler or live network. Additional independent publisher nodes are invited. Do not infer trust or execution from registry inclusion. No signatures or trust reputation are implemented.
