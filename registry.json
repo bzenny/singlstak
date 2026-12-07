@@ -1,0 +1,22 @@
+{
+  "spec": "0.1",
+  "entries": [
+    {
+      "metadata": {
+        "spec": "0.1",
+        "id": "task-tracker",
+        "version": "0.1.0",
+        "title": "Task Tracker Blueprint",
+        "description": "Synthetic local task tracker starter; realization not independently verified.",
+        "publisher": "bzenny",
+        "license": "Apache-2.0",
+        "category": "app",
+        "profile": "blueprint",
+        "origin": "https://github.com/bzenny/singlstak",
+        "parent": ""
+      },
+      "url": "https://raw.githubusercontent.com/bzenny/singlstak/5a2f516ca13779140be3d8ef5c07f5ae769331ba/exchange/packages/task-tracker-0.1.0.stak.zip",
+      "sha256": "17c710f2e93cc5f3f7ef6502f23d0be21e89b5d443f76faff36bb12faa5e6c11"
+    }
+  ]
+}
