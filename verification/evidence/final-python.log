@@ -1,0 +1,28 @@
+test_reference (test_bridge.BridgeTests.test_reference) ... ok
+test_reported_is_not_verified (test_bridge.BridgeTests.test_reported_is_not_verified) ... ok
+test_result_binding (test_bridge.BridgeTests.test_result_binding) ... ok
+test_unknown (test_bridge.BridgeTests.test_unknown) ... ok
+test_url_backslash (test_consolidation.ConsolidationTests.test_url_backslash) ... ok
+test_url_control (test_consolidation.ConsolidationTests.test_url_control) ... ok
+test_windows_paths (test_consolidation.ConsolidationTests.test_windows_paths) ... ok
+test_invalid_archive (test_exchange.ExchangeTests.test_invalid_archive) ... ok
+test_registry (test_exchange.ExchangeTests.test_registry) ... ok
+test_roundtrip (test_exchange.ExchangeTests.test_roundtrip) ... ok
+test_unsafe_url (test_exchange.ExchangeTests.test_unsafe_url) ... ok
+test_wrong_digest (test_exchange.ExchangeTests.test_wrong_digest) ... ok
+test_authority (test_runtime.RuntimeTests.test_authority) ... ok
+test_compile (test_runtime.RuntimeTests.test_compile) ... ok
+test_cycle (test_runtime.RuntimeTests.test_cycle) ... ok
+test_duplicate_requirement (test_runtime.RuntimeTests.test_duplicate_requirement) ... ok
+test_false_pass (test_runtime.RuntimeTests.test_false_pass) ... ok
+test_genome (test_runtime.RuntimeTests.test_genome) ... ok
+test_missing_genome_reference (test_runtime.RuntimeTests.test_missing_genome_reference) ... ok
+test_missing_reference (test_runtime.RuntimeTests.test_missing_reference) ... ok
+test_pack (test_runtime.RuntimeTests.test_pack) ... ok
+test_unavailable_capability (test_runtime.RuntimeTests.test_unavailable_capability) ... ok
+test_unsafe_path (test_runtime.RuntimeTests.test_unsafe_path) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.016s
+
+OK

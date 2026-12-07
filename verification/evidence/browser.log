@@ -1,0 +1,4 @@
+Chromium 144.0.7559.96
+BLOCKED/FAIL: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at file:///mnt/data/rc2-proof/studio-zero.html
+Call log:
+  - navigating to "file:///mnt/data/rc2-proof/studio-zero.html", waiting until "load"

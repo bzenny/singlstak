@@ -1,0 +1,1 @@
+PASS: compile, ZIP roundtrip, digest rejection, corruption rejection, published seed, duplicate requirements
