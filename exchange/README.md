@@ -1,0 +1,2 @@
+# Federation
+Any public GitHub repository can publish a registry.json conforming to SPEC.md. Keep index files small and use immutable package locations. An empty seed catalog is provided; no fictional listings. Studio imports index files and merges entries locally. It does not publish on your behalf, crawl GitHub, or automatically fetch arbitrary URLs. Use GitHub's normal release or commit workflow for distribution. Catalog consumers must verify expected package digest and inspect content. No signatures or trust reputation are implemented.
