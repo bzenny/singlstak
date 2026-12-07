@@ -1,6 +1,10 @@
-# SINGLE-STAK — v0.2 development
+# SINGLE-STAK — v0.3 development
 One shot. Not one chance.
 
-Public, Apache-2.0 licensed autonomous product realization framework. Start with [INITIALIZE.md](INITIALIZE.md) and append your brief. For adaptive compilation use [compiler/adaptive-compiler.md](compiler/adaptive-compiler.md) alongside the initializer. For portable handoff use [genome/PROTOCOL.md](genome/PROTOCOL.md). See [benchmark protocol](benchmarks/UNIVERSAL.md) and [review protocol](review/PROTOCOL.md).
+Public Apache-2.0 autonomous product realization framework.
 
-Prompt-native: no hosted compiler or automatic agent runtime is implied. Tranche 001 remains preserved in Git history. Tranche 002 is experimental; independent reviews and benchmark executions are pending. Generated products are not automatically Apache-licensed; assess their own dependencies and rights. Contributions welcome; see CONTRIBUTING.md.
+**No install:** copy [SINGLE-STAK.md](SINGLE-STAK.md) into a capable LLM and append your product idea. The host interprets and executes the instructions within actual capabilities.
+**Reference tools:** [runtime instructions](runtime/README.md) — deterministic structured compiler, StakPack generator and genome validator (Python 3.10+, standard library).
+**Governance:** [charter](CHARTER.md), [constitution](core/constitution.md), [adaptive compiler](compiler/adaptive-compiler.md), [genome](genome/PROTOCOL.md), [benchmarks](benchmarks/UNIVERSAL.md), [review](review/PROTOCOL.md).
+
+Tranche 003 is draft development, not a verified release. No hosted service or autonomous execution runtime implied. Generated products are not automatically Apache-licensed; evaluate their own rights and dependencies. Contributions: CONTRIBUTING.md.
