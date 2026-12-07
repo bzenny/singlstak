@@ -1,8 +1,6 @@
-# SINGLE-STAK v0.1 — Tranche 001
+# SINGLE-STAK — v0.2 development
 One shot. Not one chance.
 
-A public-facing autonomous product realization project.
+Public, Apache-2.0 licensed autonomous product realization framework. Start with [INITIALIZE.md](INITIALIZE.md) and append your brief. For adaptive compilation use [compiler/adaptive-compiler.md](compiler/adaptive-compiler.md) alongside the initializer. For portable handoff use [genome/PROTOCOL.md](genome/PROTOCOL.md). See [benchmark protocol](benchmarks/UNIVERSAL.md) and [review protocol](review/PROTOCOL.md).
 
-Start: paste INITIALIZE.md into a capable agent with the product brief appended. The master prompt is standalone; the other files are modular governance and engine references. Do not assume automatic runtime orchestration: the host agent executes the instructions. See CHARTER.md, core/, compiler/, engines/, schemas/, templates/ and benchmarks/.
-
-Status: proposed specification, not independently reviewed or benchmarked. No license selected; do not assume open-source redistribution permission. Published for public review, not deployment.
+Prompt-native: no hosted compiler or automatic agent runtime is implied. Tranche 001 remains preserved in Git history. Tranche 002 is experimental; independent reviews and benchmark executions are pending. Generated products are not automatically Apache-licensed; assess their own dependencies and rights. Contributions welcome; see CONTRIBUTING.md.

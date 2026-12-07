@@ -1,0 +1,41 @@
+{
+  "version": "0.2",
+  "product_id": "synthetic-task-tracker",
+  "revision": 1,
+  "checkpoint": "example-only-not-a-real-commit",
+  "requirements": [
+    {
+      "id": "R1",
+      "description": "Create task",
+      "mandatory": true,
+      "tests": [
+        "T1"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "id": "M1",
+      "paths": [
+        "src/tasks.js"
+      ],
+      "dependencies": [],
+      "requirements": [
+        "R1"
+      ],
+      "invariants": [
+        "Reject empty title"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "T1",
+      "status": "not-run",
+      "evidence": []
+    }
+  ],
+  "decisions": [],
+  "dependencies": [],
+  "change_history": []
+}

@@ -1,0 +1,27 @@
+{
+  "version": "0.2",
+  "requirements": [
+    "R1"
+  ],
+  "verified_capabilities": [],
+  "authority_ref": "local-only",
+  "engines": [
+    {
+      "id": "E1",
+      "objective": "Draft task rules",
+      "dependencies": [],
+      "requirements": [
+        "R1"
+      ],
+      "capabilities": [],
+      "outputs": [
+        "rules.md"
+      ],
+      "tests": [
+        "T1"
+      ],
+      "authority_ref": "local-only",
+      "prompt_path": "compiler/ENGINE-TEMPLATE.md"
+    }
+  ]
+}
