@@ -1,3 +1,4 @@
-# SINGLE-STAK — v0.4 development
-One shot. Not one chance.
-Public Apache-2.0 autonomous product realization framework. [Universal bootstrap](SINGLE-STAK.md) works without installation. [Runtime](runtime/README.md) compiles structured intent. [Studio](studio/README.md) provides a local browser interface and provider-independent manual handoff. [Exchange standard](exchange/SPEC.md) defines blueprint packages and federated registry indexes. [First Realization](operation/INTENT.md) tracks self-hosting case study. Independent audits and comparative benchmark trials pending; no production release implied. Generated products have separate licensing.
+# SINGLE-STAK — v0.5 development
+One shot. Not one chance. Public Apache-2.0 framework.
+[Bootstrap](SINGLE-STAK.md) · [Runtime](runtime/README.md) · [Studio](studio/README.md) · [Exchange](exchange/SPEC.md) · [SUEP](bridge/PROTOCOL.md) · [Commons](commons/README.md) · [Genome](.singlestak/genome.json)
+Run python -m studio.server, open http://127.0.0.1:8765 and select Execution Bridge. Manual provider handoff only. Author-run tests passed; browser gate blocked, independent reviews and comparative trials pending. No verified LiteLaunch release.
